@@ -4,3 +4,15 @@
 * [Overview of workflows and data approaches in bioproduction – an industry perspective]( https://www.europeanpharmaceuticalreview.com/article/126651/overview-of-workflows-and-data-approaches-in-bioproduction-an-industry-perspective/)
 * [The Search for Bioprocess Productivity Improvement](https://www.pharmtech.com/view/search-bioprocess-productivity-improvement)
 
+## Scientific Publications
+* [Discovery and Reconstitution of the Cycloclavine Biosynthetic Pathway—Enzymatic Formation of a Cyclopropyl Group] (https://onlinelibrary.wiley.com/doi/10.1002/anie.201410002/abstract;jsessionid=2AD42608F86ABC10D80FC1E55913AB58.f04t03)
+* [The Natural Diyne-Furan Fatty Acid EV-086 Is an Inhibitor of Fungal Delta-9 Fatty Acid Desaturation with Efficacy in a Model of Skin Dermatophytosis] (https://journals.asm.org/doi/10.1128/aac.01443-13)
+* [The Dsl1 Tethering Complex Actively Participates in Soluble NSF (N-Ethylmaleimide-sensitive Factor) Attachment Protein Receptor (SNARE) Complex Assembly at the Endoplasmic Reticulum in Saccharomyces cerevisiae] (https://www.jbc.org/article/S0021-9258(19)48664-X/fulltext)
+* [TOR1 and TOR2 Have Distinct Locations in Live Cells] (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2568074/)
+* [Ypt1p is essential for retrograde Golgi-ER transport and for Golgi maintenance in S. cerevisiae] (https://journals.biologists.com/jcs/article/121/8/1293/30548/Ypt1p-is-essential-for-retrograde-Golgi-ER)
+
+## Patent Applications
+* [Production of xylitol from glucose by a recombinant strain] (https://patents.google.com/patent/WO2015193350A1/en)
+
+
+
